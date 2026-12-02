@@ -1,0 +1,49 @@
+# AI-Powered Visual Data Analytics and Business Intelligence Platform
+
+An AI-powered workplace intelligence platform that combines computer vision, document intelligence, Multimodal Retrieval-Augmented Generation (RAG), and agentic AI workflows to enhance workplace safety monitoring, compliance analysis, and business decision-making.
+
+## 🚀 Project Overview
+
+The **AI-Powered Visual Data Analytics and Business Intelligence Platform** is designed to transform traditional workplace safety monitoring into an intelligent, automated, and data-driven process.
+
+The platform integrates YOLOv8-based visual processing to identify Personal Protective Equipment (PPE) and potential safety violations from images and videos. It also processes workplace inspection reports, safety manuals, and compliance documents to build a searchable knowledge base.
+
+Using Multimodal RAG and LangGraph-based agentic workflows, the system connects visual detection results with relevant safety policies to provide contextual answers, compliance insights, and actionable recommendations through an interactive business intelligence dashboard.
+
+## 🎯 Project Objectives
+
+- Automate workplace safety monitoring using computer vision.
+- Detect PPE usage and potential safety violations from visual data.
+- Extract and organize information from workplace documents.
+- Develop an intelligent searchable document knowledge base.
+- Integrate visual intelligence with document retrieval using RAG.
+- Implement agentic AI workflows using LangGraph.
+- Generate compliance reports and actionable business insights.
+- Provide an interactive dashboard for workplace intelligence.
+
+## 🛠️ Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Frontend | React.js, Vite, Tailwind CSS |
+| Backend | Python, FastAPI |
+| Computer Vision | YOLOv8, OpenCV |
+| Document Processing | PyMuPDF, python-docx, Tesseract OCR |
+| Generative AI | Gemini API |
+| RAG Framework | LangChain |
+| Agentic AI | LangGraph |
+| Embeddings | Sentence Transformers |
+| Vector Database | FAISS / ChromaDB |
+| Database | SQLite / PostgreSQL |
+| Data Visualization | Recharts |
+| Deployment | Docker |
+
+## 📌 Project Milestones
+
+### Milestone 1 – Visual Processing & Safety Detection
+
+- Implement image and video upload functionality.
+- Integrate YOLOv8 for PPE detection and workplace safety monitoring.
+- Identify safety equipment such as helmets and safety vests using an appropriate detection model.
+- Analyze visual data and identify potential safety violations.
+- Generate violation detection reports with annotated
